@@ -6992,5 +6992,31 @@
     "start_date_local": "2026-11-27T06:02:17",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 40031.41015625,
+    "elevation_gain": 190.0,
+    "id": "25225284509",
+    "moving_time": 6561.7049560546875,
+    "name": "Punta Arenas Ciclismo",
+    "raw_activity_type": "cycling",
+    "raw_type": "cycling",
+    "start_date_local": "2026-11-28T08:27:15",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 5015.25,
+    "elevation_gain": 29.0,
+    "id": "25225629013",
+    "moving_time": 1874.0,
+    "name": "Punta Arenas Carrera",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-11-28T10:20:01",
+    "type": "Run",
+    "year": 2026
   }
 ]
