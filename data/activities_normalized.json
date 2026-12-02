@@ -7031,5 +7031,31 @@
     "start_date_local": "2026-11-29T20:16:50",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 2075.0,
+    "elevation_gain": 0.0,
+    "id": "25254287916",
+    "moving_time": 2659.386962890625,
+    "name": "Nataci\u00f3n en piscina",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-01T06:00:11",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25263113710",
+    "moving_time": 2824.843017578125,
+    "name": "Ciclismo en sala",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-01T21:31:56",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
