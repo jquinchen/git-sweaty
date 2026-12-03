@@ -7057,5 +7057,44 @@
     "start_date_local": "2026-12-01T21:31:56",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 2100.0,
+    "elevation_gain": 0.0,
+    "id": "25266006246",
+    "moving_time": 2631.6259765625,
+    "name": "Nataci\u00f3n en piscina",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-02T06:02:51",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 3620.0,
+    "elevation_gain": 0.0,
+    "id": "25273361133",
+    "moving_time": 2304.0,
+    "name": "Punta Arenas Entrenamiento en pista",
+    "raw_activity_type": "track_running",
+    "raw_type": "track_running",
+    "start_date_local": "2026-12-02T18:58:40",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25273786150",
+    "moving_time": 962.1920166015625,
+    "name": "Fuerza",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-02T20:16:32",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
