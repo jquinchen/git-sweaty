@@ -7109,5 +7109,31 @@
     "start_date_local": "2026-12-03T19:29:41",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 525.0,
+    "elevation_gain": 0.0,
+    "id": "25287560151",
+    "moving_time": 707.7429809570312,
+    "name": "Nataci\u00f3n en piscina",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-04T06:06:03",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 1725.0,
+    "elevation_gain": 0.0,
+    "id": "25287560659",
+    "moving_time": 2212.35595703125,
+    "name": "Nataci\u00f3n en piscina",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-04T06:24:43",
+    "type": "Swim",
+    "year": 2026
   }
 ]
