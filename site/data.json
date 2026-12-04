@@ -4913,6 +4913,15 @@
       "type": "WeightTraining",
       "url": "https://connect.garmin.com/modern/activity/25273786150",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 19,
+      "name": "Punta Arenas Entrenamiento en pista",
+      "subtype": "track_running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25284498008",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6272,6 +6281,15 @@
           "distance": 3620.0,
           "elevation_gain": 0.0,
           "moving_time": 2304.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "25284498008"
+          ],
+          "count": 1,
+          "distance": 4870.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1827.0
         }
       },
       "Swim": {
@@ -9225,7 +9243,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T14:37:16.602745+00:00",
+  "generated_at": "2026-12-04T09:31:20.654680+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",

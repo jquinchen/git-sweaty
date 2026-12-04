@@ -7096,5 +7096,18 @@
     "start_date_local": "2026-12-02T20:16:32",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 4870.0,
+    "elevation_gain": 0.0,
+    "id": "25284498008",
+    "moving_time": 1827.0,
+    "name": "Punta Arenas Entrenamiento en pista",
+    "raw_activity_type": "track_running",
+    "raw_type": "track_running",
+    "start_date_local": "2026-12-03T19:29:41",
+    "type": "Run",
+    "year": 2026
   }
 ]
