@@ -4940,6 +4940,15 @@
       "type": "Swim",
       "url": "https://connect.garmin.com/modern/activity/25287560659",
       "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 8,
+      "name": "Punta Arenas Ciclismo",
+      "subtype": "cycling",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25299574609",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5621,6 +5630,15 @@
           "distance": 40031.41015625,
           "elevation_gain": 190.0,
           "moving_time": 6561.7049560546875
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "25299574609"
+          ],
+          "count": 1,
+          "distance": 40035.19921875,
+          "elevation_gain": 179.0,
+          "moving_time": 6312.260986328125
         }
       },
       "Run": {
@@ -9271,7 +9289,7 @@
       }
     }
   },
-  "generated_at": "2026-12-05T04:06:47.658664+00:00",
+  "generated_at": "2026-12-05T19:57:49.846705+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",

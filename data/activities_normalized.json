@@ -7135,5 +7135,18 @@
     "start_date_local": "2026-12-04T06:24:43",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 40035.19921875,
+    "elevation_gain": 179.0,
+    "id": "25299574609",
+    "moving_time": 6312.260986328125,
+    "name": "Punta Arenas Ciclismo",
+    "raw_activity_type": "cycling",
+    "raw_type": "cycling",
+    "start_date_local": "2026-12-05T08:21:12",
+    "type": "Ride",
+    "year": 2026
   }
 ]
