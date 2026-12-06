@@ -7148,5 +7148,31 @@
     "start_date_local": "2026-12-05T08:21:12",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 7339.97998046875,
+    "elevation_gain": 56.0,
+    "id": "25311572616",
+    "moving_time": 3423.6810302734375,
+    "name": "Punta Arenas Carrera",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-06T11:07:33",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 2067.2099609375,
+    "elevation_gain": 48.0,
+    "id": "25311950657",
+    "moving_time": 1611.6229858398438,
+    "name": "Punta Arenas Caminar",
+    "raw_activity_type": "walking",
+    "raw_type": "walking",
+    "start_date_local": "2026-12-06T12:06:23",
+    "type": "Walk",
+    "year": 2026
   }
 ]
