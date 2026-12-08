@@ -7200,5 +7200,18 @@
     "start_date_local": "2026-12-07T18:56:08",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25331962339",
+    "moving_time": 3905.443115234375,
+    "name": "3x10' Tempo/Torque (FC)",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-08T10:28:52",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

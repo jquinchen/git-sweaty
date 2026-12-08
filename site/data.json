@@ -4985,6 +4985,15 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25325462926",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 10,
+      "name": "3x10' Tempo/Torque (FC)",
+      "subtype": "indoor_cycling",
+      "type": "VirtualRide",
+      "url": "https://connect.garmin.com/modern/activity/25331962339",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -8590,6 +8599,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2824.843017578125
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "25331962339"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3905.443115234375
         }
       },
       "Walk": {
@@ -9361,7 +9379,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T01:26:25.657103+00:00",
+  "generated_at": "2026-12-08T23:12:40.459789+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",
