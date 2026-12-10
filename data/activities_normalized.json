@@ -7213,5 +7213,31 @@
     "start_date_local": "2026-12-08T10:28:52",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 2400.0,
+    "elevation_gain": 0.0,
+    "id": "25340410529",
+    "moving_time": 3065.306884765625,
+    "name": "Nataci\u00f3n en piscina",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-09T06:03:49",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 16146.419921875,
+    "elevation_gain": 0.0,
+    "id": "25343980506",
+    "moving_time": 2406.9540417194366,
+    "name": "Tacx - 10' Tempo/Torque + 5x1'Z5 (W)",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-09T13:00:00",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
