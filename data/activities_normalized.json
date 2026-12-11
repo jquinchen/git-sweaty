@@ -7239,5 +7239,44 @@
     "start_date_local": "2026-12-09T13:00:00",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 2025.0,
+    "elevation_gain": 0.0,
+    "id": "25350793561",
+    "moving_time": 2760.52587890625,
+    "name": "Nataci\u00f3n en piscina",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-10T05:58:59",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 250.8699951171875,
+    "elevation_gain": 17.0,
+    "id": "25354304471",
+    "moving_time": 119.0,
+    "name": "Tacx - DEMO - Mont Ventoux, Sault",
+    "raw_activity_type": "virtual_ride",
+    "raw_type": "virtual_ride",
+    "start_date_local": "2026-12-10T13:46:00",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 7449.25,
+    "elevation_gain": 28.0,
+    "id": "25357756210",
+    "moving_time": 2957.1319999694824,
+    "name": "Punta Arenas Carrera",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-10T19:31:10",
+    "type": "Run",
+    "year": 2026
   }
 ]

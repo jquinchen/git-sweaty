@@ -5012,6 +5012,33 @@
       "type": "VirtualRide",
       "url": "https://connect.garmin.com/modern/activity/25343980506",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 5,
+      "name": "Nataci\u00f3n en piscina",
+      "subtype": "lap_swimming",
+      "type": "Swim",
+      "url": "https://connect.garmin.com/modern/activity/25350793561",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 13,
+      "name": "Tacx - DEMO - Mont Ventoux, Sault",
+      "subtype": "virtual_ride",
+      "type": "VirtualRide",
+      "url": "https://connect.garmin.com/modern/activity/25354304471",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 19,
+      "name": "Punta Arenas Carrera",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25357756210",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6407,6 +6434,15 @@
           "distance": 10250.0,
           "elevation_gain": 0.0,
           "moving_time": 4267.1510009765625
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "25357756210"
+          ],
+          "count": 1,
+          "distance": 7449.25,
+          "elevation_gain": 28.0,
+          "moving_time": 2957.1319999694824
         }
       },
       "Swim": {
@@ -8387,6 +8423,15 @@
           "distance": 2400.0,
           "elevation_gain": 0.0,
           "moving_time": 3065.306884765625
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "25350793561"
+          ],
+          "count": 1,
+          "distance": 2025.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2760.52587890625
         }
       },
       "TableTennis": {
@@ -8644,6 +8689,15 @@
           "distance": 16146.419921875,
           "elevation_gain": 0.0,
           "moving_time": 2406.9540417194366
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "25354304471"
+          ],
+          "count": 1,
+          "distance": 250.8699951171875,
+          "elevation_gain": 17.0,
+          "moving_time": 119.0
         }
       },
       "Walk": {
@@ -9415,7 +9469,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T02:31:53.172522+00:00",
+  "generated_at": "2026-12-11T05:25:41.152748+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",
