@@ -7278,5 +7278,44 @@
     "start_date_local": "2026-12-10T19:31:10",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 2625.0,
+    "elevation_gain": 0.0,
+    "id": "25360851051",
+    "moving_time": 3180.54296875,
+    "name": "Nataci\u00f3n en piscina",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-11T06:03:35",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 25389.119140625,
+    "elevation_gain": 0.0,
+    "id": "25362273063",
+    "moving_time": 3172.0,
+    "name": "Tacx - Base 3",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-11T09:02:39",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25365283058",
+    "moving_time": 1367.79296875,
+    "name": "Fuerza",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-11T14:48:10",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

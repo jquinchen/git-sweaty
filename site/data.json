@@ -5039,6 +5039,33 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25357756210",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 6,
+      "name": "Nataci\u00f3n en piscina",
+      "subtype": "lap_swimming",
+      "type": "Swim",
+      "url": "https://connect.garmin.com/modern/activity/25360851051",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 9,
+      "name": "Tacx - Base 3",
+      "subtype": "indoor_cycling",
+      "type": "VirtualRide",
+      "url": "https://connect.garmin.com/modern/activity/25362273063",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 14,
+      "name": "Fuerza",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25365283058",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -8432,6 +8459,15 @@
           "distance": 2025.0,
           "elevation_gain": 0.0,
           "moving_time": 2760.52587890625
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "25360851051"
+          ],
+          "count": 1,
+          "distance": 2625.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3180.54296875
         }
       },
       "TableTennis": {
@@ -8698,6 +8734,15 @@
           "distance": 250.8699951171875,
           "elevation_gain": 17.0,
           "moving_time": 119.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "25362273063"
+          ],
+          "count": 1,
+          "distance": 25389.119140625,
+          "elevation_gain": 0.0,
+          "moving_time": 3172.0
         }
       },
       "Walk": {
@@ -9073,6 +9118,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1063.6429443359375
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "25365283058"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1367.79296875
         }
       },
       "Yoga": {
@@ -9469,7 +9523,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T05:25:41.152748+00:00",
+  "generated_at": "2026-12-12T05:17:25.508699+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",
