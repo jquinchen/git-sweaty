@@ -7317,5 +7317,44 @@
     "start_date_local": "2026-12-11T14:48:10",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 33436.05859375,
+    "elevation_gain": 177.0,
+    "id": "25372034717",
+    "moving_time": 5440.9730224609375,
+    "name": "Punta Arenas Ciclismo",
+    "raw_activity_type": "cycling",
+    "raw_type": "cycling",
+    "start_date_local": "2026-12-12T07:15:05",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 6024.0,
+    "elevation_gain": 7.0,
+    "id": "25372036107",
+    "moving_time": 2199.0,
+    "name": "Punta Arenas Carrera",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-12T08:51:54",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 1043.5400390625,
+    "elevation_gain": 3.0,
+    "id": "25372255995",
+    "moving_time": 362.9100036621094,
+    "name": "Punta Arenas Carrera",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-12T09:33:39",
+    "type": "Run",
+    "year": 2026
   }
 ]
