@@ -7356,5 +7356,18 @@
     "start_date_local": "2026-12-12T09:33:39",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 10271.599609375,
+    "elevation_gain": 28.0,
+    "id": "25383828740",
+    "moving_time": 4430.962890625,
+    "name": "Punta Arenas Carrera",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-13T10:19:45",
+    "type": "Run",
+    "year": 2026
   }
 ]
