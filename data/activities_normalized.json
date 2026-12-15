@@ -7369,5 +7369,18 @@
     "start_date_local": "2026-12-13T10:19:45",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 6314.2998046875,
+    "elevation_gain": 0.0,
+    "id": "25397344308",
+    "moving_time": 1091.0010032653809,
+    "name": "Tacx - Prueba de FTP - Prueba de rampa (sin FTP)",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-14T19:11:44",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

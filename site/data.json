@@ -5102,6 +5102,15 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25383828740",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 19,
+      "name": "Tacx - Prueba de FTP - Prueba de rampa (sin FTP)",
+      "subtype": "indoor_cycling",
+      "type": "VirtualRide",
+      "url": "https://connect.garmin.com/modern/activity/25397344308",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -8807,6 +8816,15 @@
           "distance": 25389.119140625,
           "elevation_gain": 0.0,
           "moving_time": 3172.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "25397344308"
+          ],
+          "count": 1,
+          "distance": 6314.2998046875,
+          "elevation_gain": 0.0,
+          "moving_time": 1091.0010032653809
         }
       },
       "Walk": {
@@ -9587,7 +9605,7 @@
       }
     }
   },
-  "generated_at": "2026-12-14T03:24:19.442885+00:00",
+  "generated_at": "2026-12-15T09:36:32.359913+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",
