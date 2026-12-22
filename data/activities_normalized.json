@@ -7421,5 +7421,18 @@
     "start_date_local": "2026-12-16T18:48:52",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 1675.0,
+    "elevation_gain": 0.0,
+    "id": "25471018360",
+    "moving_time": 2585.06494140625,
+    "name": "Nataci\u00f3n en piscina",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-22T06:00:09",
+    "type": "Swim",
+    "year": 2026
   }
 ]

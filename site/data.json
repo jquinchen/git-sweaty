@@ -5138,6 +5138,15 @@
       "type": "VirtualRide",
       "url": "https://connect.garmin.com/modern/activity/25419097136",
       "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 6,
+      "name": "Nataci\u00f3n en piscina",
+      "subtype": "lap_swimming",
+      "type": "Swim",
+      "url": "https://connect.garmin.com/modern/activity/25471018360",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -8586,6 +8595,15 @@
           "distance": 3000.0,
           "elevation_gain": 0.0,
           "moving_time": 3902.39404296875
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "25471018360"
+          ],
+          "count": 1,
+          "distance": 1675.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2585.06494140625
         }
       },
       "TableTennis": {
@@ -9659,7 +9677,7 @@
       }
     }
   },
-  "generated_at": "2026-12-22T03:42:27.074183+00:00",
+  "generated_at": "2026-12-22T18:51:08.152474+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",
