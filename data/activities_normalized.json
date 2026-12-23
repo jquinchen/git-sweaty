@@ -7434,5 +7434,18 @@
     "start_date_local": "2026-12-22T06:00:09",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 20666.05078125,
+    "elevation_gain": 0.0,
+    "id": "25478368613",
+    "moving_time": 3016.188018798828,
+    "name": "Tacx - Tempo 2",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-22T19:19:04",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

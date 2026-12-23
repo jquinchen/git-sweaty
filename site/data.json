@@ -5147,6 +5147,15 @@
       "type": "Swim",
       "url": "https://connect.garmin.com/modern/activity/25471018360",
       "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 19,
+      "name": "Tacx - Tempo 2",
+      "subtype": "indoor_cycling",
+      "type": "VirtualRide",
+      "url": "https://connect.garmin.com/modern/activity/25478368613",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -8897,6 +8906,15 @@
           "distance": 24938.349609375,
           "elevation_gain": 0.0,
           "moving_time": 3600.25
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "25478368613"
+          ],
+          "count": 1,
+          "distance": 20666.05078125,
+          "elevation_gain": 0.0,
+          "moving_time": 3016.188018798828
         }
       },
       "Walk": {
@@ -9677,7 +9695,7 @@
       }
     }
   },
-  "generated_at": "2026-12-22T18:51:08.152474+00:00",
+  "generated_at": "2026-12-23T03:07:37.907948+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",
