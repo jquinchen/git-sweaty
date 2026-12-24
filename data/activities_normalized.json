@@ -7460,5 +7460,18 @@
     "start_date_local": "2026-12-23T06:03:15",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 2200.0,
+    "elevation_gain": 0.0,
+    "id": "25491451649",
+    "moving_time": 3038.219970703125,
+    "name": "Nataci\u00f3n en piscina",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-24T06:00:26",
+    "type": "Swim",
+    "year": 2026
   }
 ]
