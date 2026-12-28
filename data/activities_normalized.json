@@ -7473,5 +7473,18 @@
     "start_date_local": "2026-12-24T06:00:26",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 34482.0390625,
+    "elevation_gain": 0.0,
+    "id": "25527610786",
+    "moving_time": 4991.279968261719,
+    "name": "Tacx - Base 5",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-27T20:38:09",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
