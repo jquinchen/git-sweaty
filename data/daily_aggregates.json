@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:34:22.891257+00:00",
+  "generated_at": "2026-12-29T19:41:04.727182+00:00",
   "years": {
     "2025": {
       "Ride": {
@@ -3473,6 +3473,15 @@
           "distance": 2200.0,
           "elevation_gain": 0.0,
           "moving_time": 3038.219970703125
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "25541440527"
+          ],
+          "count": 1,
+          "distance": 2875.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3639.677978515625
         }
       },
       "TableTennis": {
