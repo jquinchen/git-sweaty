@@ -5192,6 +5192,24 @@
       "type": "Swim",
       "url": "https://connect.garmin.com/modern/activity/25541440527",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 19,
+      "name": "Punta Arenas Entrenamiento en pista",
+      "subtype": "track_running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25549721739",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 19,
+      "name": "Punta Arenas Carrera",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25549967090",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6633,6 +6651,16 @@
           "distance": 7510.0,
           "elevation_gain": 1.0,
           "moving_time": 3114.125961303711
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "25549721739",
+            "25549967090"
+          ],
+          "count": 2,
+          "distance": 5687.669921875,
+          "elevation_gain": 20.0,
+          "moving_time": 2390.0
         }
       },
       "Swim": {
@@ -9767,7 +9795,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T19:41:04.734176+00:00",
+  "generated_at": "2026-12-30T03:16:15.189773+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",
