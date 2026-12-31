@@ -5219,6 +5219,15 @@
       "type": "Swim",
       "url": "https://connect.garmin.com/modern/activity/25553345438",
       "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 18,
+      "name": "Tacx - Base 1",
+      "subtype": "indoor_cycling",
+      "type": "VirtualRide",
+      "url": "https://connect.garmin.com/modern/activity/25560925695",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -9033,6 +9042,15 @@
           "distance": 34482.0390625,
           "elevation_gain": 0.0,
           "moving_time": 4991.279968261719
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "25560925695"
+          ],
+          "count": 1,
+          "distance": 25624.470703125,
+          "elevation_gain": 0.0,
+          "moving_time": 3600.281982421875
         }
       },
       "Walk": {
@@ -9813,7 +9831,7 @@
       }
     }
   },
-  "generated_at": "2026-12-30T19:07:35.047184+00:00",
+  "generated_at": "2026-12-31T03:27:29.041657+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",
