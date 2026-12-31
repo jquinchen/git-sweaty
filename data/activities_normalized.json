@@ -7551,5 +7551,31 @@
     "start_date_local": "2026-12-30T18:52:35",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 2600.0,
+    "elevation_gain": 0.0,
+    "id": "25564386757",
+    "moving_time": 3310.867919921875,
+    "name": "Nataci\u00f3n en piscina",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-31T06:03:54",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 388.739990234375,
+    "elevation_gain": 0.0,
+    "id": "25570586727",
+    "moving_time": 518.0,
+    "name": "Punta Arenas Nataci\u00f3n en aguas abiertas",
+    "raw_activity_type": "open_water_swimming",
+    "raw_type": "open_water_swimming",
+    "start_date_local": "2026-12-31T15:46:58",
+    "type": "Swim",
+    "year": 2026
   }
 ]
