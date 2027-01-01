@@ -9859,7 +9859,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T19:35:36.301919+00:00",
+  "generated_at": "2027-01-01T03:33:30.851038+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",
@@ -9944,6 +9944,7 @@
   "week_start": "monday",
   "years": [
     2025,
-    2026
+    2026,
+    2027
   ]
 }
