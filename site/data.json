@@ -5246,6 +5246,15 @@
       "type": "Swim",
       "url": "https://connect.garmin.com/modern/activity/25570586727",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 11,
+      "name": "Punta Arenas Nataci\u00f3n en aguas abiertas",
+      "subtype": "open_water_swimming",
+      "type": "Swim",
+      "url": "https://connect.garmin.com/modern/activity/25577514588",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -9857,9 +9866,22 @@
           "moving_time": 395.0
         }
       }
+    },
+    "2027": {
+      "Swim": {
+        "2027-01-01": {
+          "activity_ids": [
+            "25577514588"
+          ],
+          "count": 1,
+          "distance": 605.280029296875,
+          "elevation_gain": 0.0,
+          "moving_time": 872.0
+        }
+      }
     }
   },
-  "generated_at": "2027-01-01T03:33:30.851038+00:00",
+  "generated_at": "2027-01-01T19:31:07.116726+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",

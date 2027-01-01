@@ -7577,5 +7577,18 @@
     "start_date_local": "2026-12-31T15:46:58",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 605.280029296875,
+    "elevation_gain": 0.0,
+    "id": "25577514588",
+    "moving_time": 872.0,
+    "name": "Punta Arenas Nataci\u00f3n en aguas abiertas",
+    "raw_activity_type": "open_water_swimming",
+    "raw_type": "open_water_swimming",
+    "start_date_local": "2027-01-01T11:38:30",
+    "type": "Swim",
+    "year": 2027
   }
 ]
