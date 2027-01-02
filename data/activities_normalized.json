@@ -7590,5 +7590,18 @@
     "start_date_local": "2027-01-01T11:38:30",
     "type": "Swim",
     "year": 2027
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25581954054",
+    "moving_time": 857.3690185546875,
+    "name": "Fuerza",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2027-01-01T20:28:27",
+    "type": "WeightTraining",
+    "year": 2027
   }
 ]

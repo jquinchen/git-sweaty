@@ -5255,6 +5255,15 @@
       "type": "Swim",
       "url": "https://connect.garmin.com/modern/activity/25577514588",
       "year": 2027
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 20,
+      "name": "Fuerza",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25581954054",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -9878,10 +9887,21 @@
           "elevation_gain": 0.0,
           "moving_time": 872.0
         }
+      },
+      "WeightTraining": {
+        "2027-01-01": {
+          "activity_ids": [
+            "25581954054"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 857.3690185546875
+        }
       }
     }
   },
-  "generated_at": "2027-01-01T19:31:07.116726+00:00",
+  "generated_at": "2027-01-02T03:07:06.932352+00:00",
   "other_bucket": "OtherSports",
   "repo": "jquinchen/git-sweaty",
   "source": "garmin",
